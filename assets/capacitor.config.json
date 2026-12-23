@@ -1,0 +1,11 @@
+{
+	"appId": "com.advancemanager.enterprise",
+	"appName": "Advance Manager",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"allowMixedContent": false
+	}
+}
